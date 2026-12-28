@@ -1,7 +1,7 @@
 # Cyclistic Bike-Share Analysis: Converting Casual Riders into Annual Members
 
 **Author:** Will MacEachern | **Date:** December 28, 2026  
-📄 **[View Executive Presentation Deck (PDF)](Cyclistic_Case_Study_Presentation.pdf)**
+📄 **[View Executive Presentation Deck (PDF)](Cyclistic_User_Trends_Analysis.pdf)**
 
 ## Executive Summary
 Cyclistic, a Chicago-based bike-share company, aims to maximize future profitability by converting casual riders (single-ride and full-day pass users) into annual members. An analysis of **12 months of historical trip data (`202512` through `202611`)** revealed clear behavioral differences between the two groups: annual members rely on Cyclistic for consistent weekday commuting (~580K–665K weekday rides peaking at 8:00 AM and 5:00 PM), whereas casual riders take significantly longer leisure trips (15.0–20.4 minutes) concentrated on Friday–Sunday afternoons, during warm-weather months (June–September), and along lakefront landmarks—with **75.9% of casual rides taken on electric bikes**.

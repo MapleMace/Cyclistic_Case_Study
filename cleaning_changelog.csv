@@ -1,0 +1,5 @@
+Step,Rows Before,Rows After,Rows Removed,% Removed,Notes
+1. Deduplicate ride_id,6386317,6386282,35,0.0,Removed duplicate trip IDs
+2. Remove trips < 1 min,6386282,6227001,159281,2.49,Filtered negative durations & false starts (< 60 sec)
+3. Remove trips > 24 hours,6227001,6221955,5046,0.08,"Filtered extreme outliers (> 1,440 min)"
+4. Nullify placeholder coordinates,6221955,6221955,0,0.0,"Set start_lat/lng to NaN on 1,221,931 rows and end_lat/lng to NaN on 1,266,927 rows with missing station IDs (rows retained)"
